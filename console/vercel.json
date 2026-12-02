@@ -1,6 +1,7 @@
 {
   "rewrites": [
     { "source": "/radar", "destination": "https://radar-production-7d83a02a.up.railway.app/radar/" },
-    { "source": "/radar/:path*", "destination": "https://radar-production-7d83a02a.up.railway.app/radar/:path*" }
+    { "source": "/radar/", "destination": "https://radar-production-7d83a02a.up.railway.app/radar/" },
+    { "source": "/radar/:path+", "destination": "https://radar-production-7d83a02a.up.railway.app/radar/:path+" }
   ]
 }
