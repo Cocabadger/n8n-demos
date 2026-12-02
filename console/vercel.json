@@ -1,7 +1,7 @@
 {
-  "rewrites": [
-    { "source": "/radar", "destination": "https://radar-production-7d83a02a.up.railway.app/radar/" },
-    { "source": "/radar/", "destination": "https://radar-production-7d83a02a.up.railway.app/radar/" },
-    { "source": "/radar/:path+", "destination": "https://radar-production-7d83a02a.up.railway.app/radar/:path+" }
+  "redirects": [
+    { "source": "/radar", "destination": "https://hooks-radar.vercel.app/", "permanent": false },
+    { "source": "/radar/", "destination": "https://hooks-radar.vercel.app/", "permanent": false },
+    { "source": "/radar/:path+", "destination": "https://hooks-radar.vercel.app/", "permanent": false }
   ]
 }
